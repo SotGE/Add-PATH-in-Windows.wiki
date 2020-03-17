@@ -1,1 +1,1 @@
-Welcome to the Add-PATH-in-Windows wiki!
+Welcome to the Add PATH in Windows wiki!
